@@ -1,6 +1,6 @@
 # Hi, I'm Matías 👋
 
-Software engineer from Córdoba, Argentina. I work embedded with clients to turn messy business problems into production software: integrations, automation, and AI.
+Software developer from Córdoba, Argentina. I work embedded with clients to turn messy business problems into production software: integrations, automation, and AI.
 
 - 🔌 **Integrations:** Argentina's tax authority (ARCA/AFIP), Mercado Pago, REST/SOAP/Webhooks, legacy Visual FoxPro ↔ .NET via COM Interop
 - 🤖 **AI in production:** LLM-based OCR for receipts and handwritten forms (LlamaIndex / LlamaCloud)
